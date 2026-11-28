@@ -133,6 +133,13 @@
     "deadline": "2026-11-29T12:26:00+09:00"
   },
   {
+    "id": "sanyou_5R",
+    "track": "sanyou",
+    "race_num": "5R",
+    "time_str": "12:31",
+    "deadline": "2026-11-29T12:31:00+09:00"
+  },
+  {
     "id": "玉野_5R",
     "track": "玉野",
     "race_num": "5R",
@@ -147,6 +154,13 @@
     "deadline": "2026-11-29T12:52:00+09:00"
   },
   {
+    "id": "sanyou_6R",
+    "track": "sanyou",
+    "race_num": "6R",
+    "time_str": "12:59",
+    "deadline": "2026-11-29T12:59:00+09:00"
+  },
+  {
     "id": "玉野_6R",
     "track": "玉野",
     "race_num": "6R",
@@ -159,6 +173,13 @@
     "race_num": "6R",
     "time_str": "13:18",
     "deadline": "2026-11-29T13:18:00+09:00"
+  },
+  {
+    "id": "sanyou_7R",
+    "track": "sanyou",
+    "race_num": "7R",
+    "time_str": "13:29",
+    "deadline": "2026-11-29T13:29:00+09:00"
   },
   {
     "id": "玉野_7R",
@@ -182,6 +203,13 @@
     "deadline": "2026-11-29T13:57:00+09:00"
   },
   {
+    "id": "sanyou_8R",
+    "track": "sanyou",
+    "race_num": "8R",
+    "time_str": "14:00",
+    "deadline": "2026-11-29T14:00:00+09:00"
+  },
+  {
     "id": "平塚_8R",
     "track": "平塚",
     "race_num": "8R",
@@ -194,6 +222,13 @@
     "race_num": "9R",
     "time_str": "14:23",
     "deadline": "2026-11-29T14:23:00+09:00"
+  },
+  {
+    "id": "sanyou_9R",
+    "track": "sanyou",
+    "race_num": "9R",
+    "time_str": "14:32",
+    "deadline": "2026-11-29T14:32:00+09:00"
   },
   {
     "id": "平塚_9R",
@@ -224,6 +259,13 @@
     "deadline": "2026-11-29T15:04:00+09:00"
   },
   {
+    "id": "sanyou_10R",
+    "track": "sanyou",
+    "race_num": "10R",
+    "time_str": "15:04",
+    "deadline": "2026-11-29T15:04:00+09:00"
+  },
+  {
     "id": "玉野_11R",
     "track": "玉野",
     "race_num": "11R",
@@ -243,6 +285,13 @@
     "race_num": "11R",
     "time_str": "15:32",
     "deadline": "2026-11-29T15:32:00+09:00"
+  },
+  {
+    "id": "sanyou_11R",
+    "track": "sanyou",
+    "race_num": "11R",
+    "time_str": "15:36",
+    "deadline": "2026-11-29T15:36:00+09:00"
   },
   {
     "id": "奈良_1R",
@@ -282,6 +331,13 @@
   {
     "id": "平塚_12R",
     "track": "平塚",
+    "race_num": "12R",
+    "time_str": "16:10",
+    "deadline": "2026-11-29T16:10:00+09:00"
+  },
+  {
+    "id": "sanyou_12R",
+    "track": "sanyou",
     "race_num": "12R",
     "time_str": "16:10",
     "deadline": "2026-11-29T16:10:00+09:00"
@@ -516,5 +572,19 @@
     "race_num": "4R",
     "time_str": "22:44",
     "deadline": "2026-11-29T22:44:00+09:00"
+  },
+  {
+    "id": "飯塚_5R",
+    "track": "飯塚",
+    "race_num": "5R",
+    "time_str": "23:10",
+    "deadline": "2026-11-29T23:10:00+09:00"
+  },
+  {
+    "id": "飯塚_6R",
+    "track": "飯塚",
+    "race_num": "6R",
+    "time_str": "23:36",
+    "deadline": "2026-11-29T23:36:00+09:00"
   }
 ]
