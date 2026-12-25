@@ -1,73 +1,24 @@
 [
   {
-    "id": "伊勢崎_6R",
-    "track": "伊勢崎",
-    "race_num": "6R",
-    "time_str": "13:11",
-    "deadline": "2026-12-25T13:11:00+09:00"
-  },
-  {
-    "id": "伊勢崎_7R",
-    "track": "伊勢崎",
-    "race_num": "7R",
-    "time_str": "13:41",
-    "deadline": "2026-12-25T13:41:00+09:00"
-  },
-  {
-    "id": "伊勢崎_8R",
-    "track": "伊勢崎",
-    "race_num": "8R",
-    "time_str": "14:12",
-    "deadline": "2026-12-25T14:12:00+09:00"
-  },
-  {
-    "id": "伊勢崎_9R",
-    "track": "伊勢崎",
-    "race_num": "9R",
-    "time_str": "14:44",
-    "deadline": "2026-12-25T14:44:00+09:00"
-  },
-  {
-    "id": "伊勢崎_10R",
-    "track": "伊勢崎",
-    "race_num": "10R",
-    "time_str": "15:16",
-    "deadline": "2026-12-25T15:16:00+09:00"
-  },
-  {
-    "id": "伊勢崎_11R",
-    "track": "伊勢崎",
-    "race_num": "11R",
-    "time_str": "15:54",
-    "deadline": "2026-12-25T15:54:00+09:00"
-  },
-  {
-    "id": "伊勢崎_12R",
-    "track": "伊勢崎",
-    "race_num": "12R",
-    "time_str": "16:33",
-    "deadline": "2026-12-25T16:33:00+09:00"
-  },
-  {
-    "id": "sanyou_1R",
-    "track": "sanyou",
-    "race_num": "1R",
-    "time_str": "19:51",
-    "deadline": "2026-12-25T19:51:00+09:00"
-  },
-  {
-    "id": "sanyou_2R",
-    "track": "sanyou",
-    "race_num": "2R",
-    "time_str": "20:18",
-    "deadline": "2026-12-25T20:18:00+09:00"
-  },
-  {
     "id": "sanyou_3R",
     "track": "sanyou",
     "race_num": "3R",
     "time_str": "20:46",
     "deadline": "2026-12-25T20:46:00+09:00"
+  },
+  {
+    "id": "別府_1R",
+    "track": "別府",
+    "race_num": "1R",
+    "time_str": "20:52",
+    "deadline": "2026-12-25T20:52:00+09:00"
+  },
+  {
+    "id": "西武園_2R",
+    "track": "西武園",
+    "race_num": "2R",
+    "time_str": "21:00",
+    "deadline": "2026-12-25T21:00:00+09:00"
   },
   {
     "id": "sanyou_4R",
@@ -77,11 +28,46 @@
     "deadline": "2026-12-25T21:14:00+09:00"
   },
   {
+    "id": "別府_2R",
+    "track": "別府",
+    "race_num": "2R",
+    "time_str": "21:16",
+    "deadline": "2026-12-25T21:16:00+09:00"
+  },
+  {
+    "id": "西武園_3R",
+    "track": "西武園",
+    "race_num": "3R",
+    "time_str": "21:24",
+    "deadline": "2026-12-25T21:24:00+09:00"
+  },
+  {
+    "id": "別府_3R",
+    "track": "別府",
+    "race_num": "3R",
+    "time_str": "21:40",
+    "deadline": "2026-12-25T21:40:00+09:00"
+  },
+  {
     "id": "sanyou_5R",
     "track": "sanyou",
     "race_num": "5R",
     "time_str": "21:42",
     "deadline": "2026-12-25T21:42:00+09:00"
+  },
+  {
+    "id": "西武園_4R",
+    "track": "西武園",
+    "race_num": "4R",
+    "time_str": "21:48",
+    "deadline": "2026-12-25T21:48:00+09:00"
+  },
+  {
+    "id": "別府_4R",
+    "track": "別府",
+    "race_num": "4R",
+    "time_str": "22:04",
+    "deadline": "2026-12-25T22:04:00+09:00"
   },
   {
     "id": "sanyou_6R",
@@ -91,6 +77,20 @@
     "deadline": "2026-12-25T22:10:00+09:00"
   },
   {
+    "id": "西武園_5R",
+    "track": "西武園",
+    "race_num": "5R",
+    "time_str": "22:13",
+    "deadline": "2026-12-25T22:13:00+09:00"
+  },
+  {
+    "id": "別府_5R",
+    "track": "別府",
+    "race_num": "5R",
+    "time_str": "22:31",
+    "deadline": "2026-12-25T22:31:00+09:00"
+  },
+  {
     "id": "sanyou_7R",
     "track": "sanyou",
     "race_num": "7R",
@@ -98,11 +98,39 @@
     "deadline": "2026-12-25T22:38:00+09:00"
   },
   {
+    "id": "西武園_6R",
+    "track": "西武園",
+    "race_num": "6R",
+    "time_str": "22:40",
+    "deadline": "2026-12-25T22:40:00+09:00"
+  },
+  {
+    "id": "別府_6R",
+    "track": "別府",
+    "race_num": "6R",
+    "time_str": "22:58",
+    "deadline": "2026-12-25T22:58:00+09:00"
+  },
+  {
     "id": "sanyou_8R",
     "track": "sanyou",
     "race_num": "8R",
     "time_str": "23:06",
     "deadline": "2026-12-25T23:06:00+09:00"
+  },
+  {
+    "id": "西武園_7R",
+    "track": "西武園",
+    "race_num": "7R",
+    "time_str": "23:07",
+    "deadline": "2026-12-25T23:07:00+09:00"
+  },
+  {
+    "id": "別府_7R",
+    "track": "別府",
+    "race_num": "7R",
+    "time_str": "23:25",
+    "deadline": "2026-12-25T23:25:00+09:00"
   },
   {
     "id": "sanyou_9R",
